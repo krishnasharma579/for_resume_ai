@@ -1,0 +1,21 @@
+
+# Environment variables
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+
+# Uploaded resumes and documents
+backend/uploads/
+
+# Frontend dependencies
+node_modules/
+
+# IDE files
+.vscode/
